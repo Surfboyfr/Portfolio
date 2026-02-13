@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/b58b17868c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Navbar -->
+   <main>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">Damola<span>.</span></h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+       <div class="menu-toggle" id="mobile-menu">
+  <span class="bar"></span>
+  <span class="bar"></span>
+  <span class="bar"></span>
+</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero reveal">
+    <div class="container hero-content">
+      <div class="text">
+        <h2>Hi, I'm <span>Damola Praise</span></h2>
+        <h3>Frontend Developer & Designer</h3>
+        <p>I build clean, functional, and beautiful web experiences using HTML, CSS, and JavaScript.</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+      <div class="image"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about reveal">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          I’m a passionate web developer who loves crafting digital products
+          that combine functionality and aesthetics. I enjoy solving problems,
+          learning new technologies, and helping others grow through my
+          tutorials and content.
+        </p>
+        <p>
+          My core stack includes HTML, CSS, JavaScript, and React. I also enjoy
+          designing user interfaces that feel intuitive and visually engaging.
+        </p>
+
+
+      <!-- progress bar section -->
+  <section class="skills-card" aria-labelledby="skills-title">
+    <h2 id="skills-title">My Skill Levels</h2>
+    <p class="lead">Percentage indicates my self-assessed comfort & experience level.</p>
+
+    <div class="skill" data-delay="0">
+      <div class="skill-row">
+        <div class="skill-name">HTML</div>
+        <div class="skill-percent" aria-hidden="true">90%</div>
+      </div>
+      <div class="bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="HTML proficiency">
+        <div class="bar-inner bar-html" data-percent="90"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-delay="80">
+      <div class="skill-row">
+        <div class="skill-name">CSS</div>
+        <div class="skill-percent" aria-hidden="true">88%</div>
+      </div>
+      <div class="bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="CSS proficiency">
+        <div class="bar-inner bar-css" data-percent="88"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-delay="160">
+      <div class="skill-row">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-percent" aria-hidden="true">80%</div>
+      </div>
+      <div class="bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="JavaScript proficiency">
+        <div class="bar-inner bar-js" data-percent="80"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-delay="240">
+      <div class="skill-row">
+        <div class="skill-name">React</div>
+        <div class="skill-percent" aria-hidden="true">75%</div>
+      </div>
+      <div class="bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="React proficiency">
+        <div class="bar-inner bar-react" data-percent="75"></div>
+      </div>
+    </div>
+  </section>
+
+
+      </div>
+      <div class="about-img"></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects reveal">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="/images/apeironcreatives.png" alt="Project 1" />
+          <div class="project-info">
+            <h3><a href="https://ape-iron-creatives.vercel.app/">Digital Marketing Website</a></h3>
+            <p>A digital marketing website built with modern web technologies.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="/images/VirtualR.png" alt="Project 2" />
+          <div class="project-info">
+            <h3><a href="https://virtual-r-beta-olive.vercel.app/">Virtual R Software Website</a></h3>
+            <p>A virtual reality software platform for immersive experiences.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="/images/Movie site.png" alt="Project 3" />
+          <div class="project-info">
+            <h3><a href="https://movie-website-gules-nu.vercel.app/">Movie Website</a></h3>
+            <p>A movie website built with modern web technologies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact reveal">
+
+    <h2>Contact Me</h2>
+      <p>Let’s collaborate or discuss your next project.</p>
+   <!-- From Uiverse.io by gharsh11032000 --> 
+<div class="form-container">
+      <form action="https://formspree.io/f/xpwyyrzb" method="POST" class="form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" required="">
+        </div>
+        <div class="form-group">
+          <label for="textarea">How Can We Help You?</label>
+          <textarea name="textarea" id="textarea" rows="10" cols="50" required="">          </textarea>
+        </div>
+        <button class="btn form-submit-btn" type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="container contact-content">
+     
+      <!-- <a href="" class="btn">Send Message</a> -->
+      <div class="socials">
+        <a href="https://github.com/Surfboyfr"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/damola-adebogun-36b958256?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Damola Praise. All rights reserved.</p>
+  </footer>
+</main>
+  <script>
+    const mobileMenu = document.getElementById("mobile-menu");
+    const navLinks = document.querySelector(".nav-links");
+
+    mobileMenu.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      mobileMenu.classList.toggle("active");
+    });
+
+
+
+  const reveals = document.querySelectorAll('.reveal');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target); // run only once
+      }
+    });
+  }, { threshold: 0.2 });
+
+  reveals.forEach(reveal => observer.observe(reveal));
+
+
+
+    // Animate when skill card enters viewport.
+    (function(){
+      const skills = document.querySelectorAll('.skill');
+
+      const options = {
+        root: null,
+        rootMargin: '0px 0px -8% 0px',
+        threshold: 0.15
+      };
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            const skill = entry.target;
+            const inner = skill.querySelector('.bar-inner');
+            const percent = parseInt(inner.dataset.percent, 10) || 0;
+            const outer = skill.querySelector('.bar-outer');
+
+            // Mark visible (fade+up)
+            setTimeout(() => skill.classList.add('visible'), parseInt(skill.dataset.delay || 0, 10));
+
+            // animate width
+            // small timeout for nicer staggered effect
+            setTimeout(() => {
+              inner.style.width = percent + '%';
+              // update ARIA now value
+              outer.setAttribute('aria-valuenow', percent);
+              // also update the textual percent if you want (keeps accessibility)
+              const textPercent = skill.querySelector('.skill-percent');
+              if(textPercent) textPercent.textContent = percent + '%';
+            }, 120 + (parseInt(skill.dataset.delay || 0, 10)));
+
+            // stop observing this item
+            obs.unobserve(skill);
+          }
+        });
+      }, options);
+
+      skills.forEach(s => observer.observe(s));
+    })();
+ 
+
+
+  </script>
+</body>
+</html>
